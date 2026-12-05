@@ -57,3 +57,4 @@ Google Earth Engine (JavaScript API), Landsat 8, MTBS
 
 ## Author
 Dominic Larkin, Geography, California State University, Chico
+Built with guidance from an AI assistant (Claude); I ran the analysis, checked results and wrote the interpretation.
