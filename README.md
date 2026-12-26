@@ -23,7 +23,7 @@ Landsat was used instead of Sentinel-2 because Earth Engine's Sentinel-2 surface
 
 ### Burn severity
 ![dNBR map](dnbr_map.png)
-![Severity classes](severity_map.png)
+![Severity classes](severity_map.png.png)
 
 | Severity class | dNBR range | Acres | Share |
 |---|---|---|---|
@@ -33,7 +33,7 @@ Landsat was used instead of Sentinel-2 because Earth Engine's Sentinel-2 surface
 | High | ≥ 0.66 | 8,600 | 6% |
 | **Total** | | **153,685** | |
 
-The total is within 2 acres of the MTBS mapped area (153,687 acres).
+Acreage was calculated inside the MTBS fire perimeter, so the total matches the MTBS mapped area by design.
 
 ### Comparison with MTBS
 ![MTBS official severity](mtbs_comparison.png)
@@ -41,7 +41,7 @@ The total is within 2 acres of the MTBS mapped area (153,687 acres).
 The MTBS map shows more high-severity area than mine. For this fire, MTBS analysts used dNBR thresholds of 0.06, 0.30 and 0.57, compared with the standard 0.10, 0.27 and 0.66 used here. The lower high-severity cutoff (0.57) puts areas such as Concow and Magalia, which scored about 0.66–0.69, firmly in the high class. The same imagery can produce noticeably different severity maps depending on the thresholds chosen, which is why agencies tune them for each fire.
 
 ### Vegetation recovery, 2017–2025
-![Recovery chart](recovery_chart.png)
+![Recovery chart](recovery_chart.png.png)
 
 - Mean summer NDVI across the burn area dropped from about 0.61 to 0.45 after the fire and has recovered to about 0.53, roughly half of what was lost.
 - High-severity areas dropped from about 0.81 to 0.32 and have recovered to about 0.62, roughly 60% of what was lost.
